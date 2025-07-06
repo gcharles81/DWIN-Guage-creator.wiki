@@ -20,7 +20,9 @@ pip install streamlit matplotlib numpy python-docx
 This tool was built specifically to accelerate GUI development for DWIN HMI displays (https://www.dwin-global.com/). DWIN panels require pre-rendered PNG gauge assets and .icl binary modules mapped to flash blocks without overlaps. This application streamlines both tasks with a single Streamlit interface.
 3. Getting Started
 1. Clone the repository:
-   git clone https://github.com/gcharles81/DWIN-Guage-creator.git
+   git clone https://github.com/gcharles81/DW
+[Manual_DWIN-Guage-creator_06.07.2025.pdf](https://github.com/user-attachments/files/21090575/Manual_DWIN-Guage-creator_06.07.2025.pdf)
+IN-Guage-creator.git
    cd DWIN-Guage-creator
 
 2. Install requirements:
