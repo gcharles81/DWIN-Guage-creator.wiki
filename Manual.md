@@ -23,7 +23,7 @@ This tool accelerates GUI development for **DWIN HMI** displays (https://www.dwi
 - ICL flash-block optimization for `.icl` modules  
 
 ### Main Interface  
-![Main Interface](images/main_interface.png)
+![Main Interface](DWIN-Guage-creator/images/main_interface.png)
 
 ---
 
@@ -90,7 +90,8 @@ See recomputed start/end and new filenames (prefixed by block).
 Click **Download Renamed ZIP** to grab all optimized modules.
 
 ### 4.4 Block Allocation Map  
-![Block Allocation Map](images/block_allocation_map.png)  
+![Block Allocation Map]([DWIN-Guage-creator](https://github.com/gcharles81/DWIN-Guage-creator/tree/main)/[images](https://github.com/gcharles81/DWIN-Guage-creator/tree/main/images)
+/block_allocation_map.png)  
 Color key: gray = free, blue = occupied, red = overlap/out-of-range.
 
 ---
