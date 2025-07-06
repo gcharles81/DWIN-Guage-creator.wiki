@@ -23,8 +23,7 @@ This tool accelerates GUI development for **DWIN HMI** displays (https://www.dwi
 - ICL flash-block optimization for `.icl` modules  
 
 ### Main Interface  
-![Main Interface]
-(https://github.com/gcharles81/DWIN-Guage-creator/images/main_interface.png)
+![Main Interface](https://github.com/gcharles81/DWIN-Guage-creator/blob/1f16d2b116d45fdd24f80595bafcce602e845dc9/images/main_interface.png)
 
 ---
 
